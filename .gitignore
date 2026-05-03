@@ -1,0 +1,35 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+!.env.example
+!.env*.example
+
+# Dependencies
+node_modules/
+jspm_packages/
+.npm
+
+# Build & distribution outputs
+dist/
+build/
+out/
+.serverless/
+
+# Logs
+*.log
+logs/
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
